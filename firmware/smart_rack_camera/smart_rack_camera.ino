@@ -6,7 +6,7 @@
   doesn't need the IP typed in
 
   board: AI Thinker ESP32-CAM
-  power: its own 5 V 2 A supply, not shared with the servo/fan (it keeps resetting)
+  power: the same 5 V 2 A adapter as the rack (5V and GND pins)
 */
 
 #include "secrets.h"

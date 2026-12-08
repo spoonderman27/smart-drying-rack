@@ -69,10 +69,10 @@ for real clothes.
 | Relay module   | IN, VCC, GND (jumper on H) | D8, VIN, G                    |
 | Fan            | +, -                       | 5 V through relay COM and NO, G |
 | 16x2 LCD (I2C) | SDA, SCL, VCC, GND         | D2, D1, VIN, G                |
-| ESP32-CAM      | 5V, GND                    | its own 5 V, 2 A supply       |
+| ESP32-CAM      | 5V, GND                    | VIN (5 V), G                  |
 
-All grounds are connected together. The NodeMCU, servo, relay, fan and LCD
-share one 5 V adapter of at least 2 A on VIN.
+All grounds are connected together. The NodeMCU, servo, relay, fan, LCD and
+ESP32-CAM all share one 5 V adapter of at least 2 A on VIN.
 
 ## Folders
 

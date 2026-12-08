@@ -59,6 +59,11 @@ for real clothes.
 
 ## Wiring (NodeMCU)
 
+![Wiring diagram](docs/wiring.png)
+
+In the picture, every 5V and GND tag joins the breadboard's red (+) and
+blue (−) rails, and every 3.3V tag joins the NodeMCU 3V pin.
+
 | Part           | Part pins                  | Connected to                  |
 |----------------|----------------------------|-------------------------------|
 | HX711          | VCC, GND, DT, SCK          | 3V3, G, D6, D5                |

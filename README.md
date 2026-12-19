@@ -1,6 +1,6 @@
 # Smart Drying Rack
 
-🎬 **Parody pitch video:** https://youtu.be/YOUR_LINK
+🎬 **Parody pitch video:** https://youtu.be/y8apv_y2KTk
 
 An IoT clothes drying rack. It swings the clothes out to the sun, brings them
 back in when it rains, and weighs them to know when they are dry.
@@ -85,10 +85,10 @@ ESP32-CAM all share one 5 V adapter of at least 2 A on VIN.
 
 |Folder|What's inside|
 |-|-|
-|`firmware/smart\_drying\_rack`|NodeMCU code (the rack)|
-|`firmware/smart\_rack\_camera`|ESP32-CAM code (live video)|
-|`firmware/hx711\_test`|small sketch to test the load cell wiring|
-|`drying\_rack\_app`|Flutter app for Android|
+|`firmware/smart\\\_drying\\\_rack`|NodeMCU code (the rack)|
+|`firmware/smart\\\_rack\\\_camera`|ESP32-CAM code (live video)|
+|`firmware/hx711\\\_test`|small sketch to test the load cell wiring|
+|`drying\\\_rack\\\_app`|Flutter app for Android|
 |`docs`|diagrams|
 
 ## Setup
@@ -99,7 +99,7 @@ ESP32-CAM all share one 5 V adapter of at least 2 A on VIN.
 in [drying\_rack\_app/README.md](drying_rack_app/README.md#blynk-datastreams).
 Blynk cuts off values outside a datastream's min and max, so set ranges
 that fit (for example V9 needs 15 to 3600).
-2. Add two events, `rain\_alert` and `clothes\_dry`, and turn on push
+2. Add two events, `rain\\\_alert` and `clothes\\\_dry`, and turn on push
 notifications for both.
 3. Make a device from the template and copy its auth token.
 
@@ -111,12 +111,12 @@ Adafruit DHT sensor library.
 3. In each firmware folder, copy `secrets.example.h` to `secrets.h` and fill
 in your Wi-Fi and Blynk details. `secrets.h` is in `.gitignore`, so it
 stays on your computer.
-4. Upload `smart\_drying\_rack` with the board set to
-**NodeMCU 1.0 (ESP-12E Module)**, and `smart\_rack\_camera` with
+4. Upload `smart\\\_drying\\\_rack` with the board set to
+**NodeMCU 1.0 (ESP-12E Module)**, and `smart\\\_rack\\\_camera` with
 **AI Thinker ESP32-CAM**.
 5. Switch on with the rack empty, because the scale sets itself to 0 g at
 the start. If the weight is wrong, hang a known weight and change
-`SCALE\_FACTOR` in the code.
+`SCALE\\\_FACTOR` in the code.
 
 ### 3\. App
 
